@@ -1,0 +1,91 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    padding:20px;
+}
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+header h1{
+    color:#1e88e5;
+}
+
+.category-section{
+    max-width:500px;
+    margin:auto;
+    margin-bottom:30px;
+}
+
+.category-section select{
+    width:100%;
+    padding:12px;
+}
+
+.converter{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    width:350px;
+}
+
+.box label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+.box input,
+.box select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.formula-section{
+    text-align:center;
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+#formula{
+    margin-top:10px;
+    color:#1e88e5;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+
+    .converter{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .box{
+        width:100%;
+        max-width:400px;
+    }
+
+}
+
